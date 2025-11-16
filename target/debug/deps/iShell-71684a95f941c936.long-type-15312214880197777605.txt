@@ -1,0 +1,2 @@
+for<'a, 'b> fn(&'a tabled::settings::Alignment, &'b tabled::settings::Alignment) -> bool {<tabled::settings::Alignment as PartialOrd>::le}
+for<'a, 'b> fn(&'a tabled::settings::Alignment, &'b tabled::settings::Alignment) -> bool {<tabled::settings::Alignment as PartialOrd>::le}: TableOption<VecRecords<tabled::grid::records::vec_records::Text<String>>, ColoredConfig, CompleteDimension>

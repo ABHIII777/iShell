@@ -1,0 +1,12 @@
+/Users/abhipatel/Documents/Developer/iShell/target/debug/deps/nu_json-cf48f33895228c7d.d: /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/lib.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/builder.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/de.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/error.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/ser.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/util.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/value.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/../README.md
+
+/Users/abhipatel/Documents/Developer/iShell/target/debug/deps/libnu_json-cf48f33895228c7d.rmeta: /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/lib.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/builder.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/de.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/error.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/ser.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/util.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/value.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/../README.md
+
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/lib.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/builder.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/de.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/error.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/ser.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/util.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/value.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nu-json-0.108.0/src/../README.md:

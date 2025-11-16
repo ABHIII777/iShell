@@ -1,0 +1,10 @@
+/Users/abhipatel/Documents/Developer/iShell/target/debug/deps/prettytable-ddad074e8c48ab75.d: /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/lib.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/cell.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/format.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/row.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/utils.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/csv.rs
+
+/Users/abhipatel/Documents/Developer/iShell/target/debug/deps/libprettytable-ddad074e8c48ab75.rmeta: /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/lib.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/cell.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/format.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/row.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/utils.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/csv.rs
+
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/lib.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/cell.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/format.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/row.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/utils.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/prettytable-0.10.0/src/csv.rs:

@@ -1,0 +1,2 @@
+fn() -> tabled::settings::Style<On, On, On, On, On, On, 0, 0> {tabled::settings::Style::<(), (), (), (), (), (), 0, 0>::modern}
+fn() -> tabled::settings::Style<On, On, On, On, On, On, 0, 0> {tabled::settings::Style::<(), (), (), (), (), (), 0, 0>::modern}: TableOption<VecRecords<tabled::grid::records::vec_records::Text<String>>, ColoredConfig, CompleteDimension>

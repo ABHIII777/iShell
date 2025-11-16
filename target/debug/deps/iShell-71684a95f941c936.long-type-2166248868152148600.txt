@@ -1,0 +1,1 @@
+ratatui::prelude::Text<'_>: From<std::iter::Map<std::str::Lines<'_>, {closure@src/ui.rs:52:58: 52:64}>>

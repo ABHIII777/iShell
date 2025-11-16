@@ -1,0 +1,16 @@
+/Users/abhipatel/Documents/Developer/iShell/target/debug/deps/typetag-1fcd65be33265a01.d: /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/lib.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/adjacently.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/content.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/de.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/externally.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/internally.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/is_serialize_str.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/private.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/ser.rs /Users/abhipatel/Documents/Developer/iShell/target/debug/build/typetag-d4ce9b94dbb43161/out/private.rs
+
+/Users/abhipatel/Documents/Developer/iShell/target/debug/deps/libtypetag-1fcd65be33265a01.rmeta: /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/lib.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/adjacently.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/content.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/de.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/externally.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/internally.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/is_serialize_str.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/private.rs /Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/ser.rs /Users/abhipatel/Documents/Developer/iShell/target/debug/build/typetag-d4ce9b94dbb43161/out/private.rs
+
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/lib.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/adjacently.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/content.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/de.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/externally.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/internally.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/is_serialize_str.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/private.rs:
+/Users/abhipatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typetag-0.2.21/src/ser.rs:
+/Users/abhipatel/Documents/Developer/iShell/target/debug/build/typetag-d4ce9b94dbb43161/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/abhipatel/Documents/Developer/iShell/target/debug/build/typetag-d4ce9b94dbb43161/out
